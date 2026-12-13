@@ -1,1 +1,1 @@
-# git-github-practice
+# Customer Churn Demo
